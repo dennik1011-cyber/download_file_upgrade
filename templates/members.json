@@ -1,0 +1,20 @@
+[
+  {
+    "first_name": "Mark",
+    "last_name": "Watney",
+    "photo": "img/member1.jpg",
+    "professions": ["Botanist", "Engineer", "Astronaut"]
+  },
+  {
+    "first_name": "Ellen",
+    "last_name": "Ripley",
+    "photo": "img/member2.jpg",
+    "professions": ["Officer", "Pilot", "Scientist"]
+  },
+  {
+    "first_name": "John",
+    "last_name": "Carter",
+    "photo": "img/member3.jpg",
+    "professions": ["Explorer", "Warrior", "Strategist"]
+  }
+]
